@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Database: a lid and three stacked discs -->
+  <path fill="#2f77bc" d="M8 47v5c0 5 10.700 9 24 9s24-4 24-9v-5c-4 4.500-13.500 7-24 7S12 51.500 8 47z"/>
+  <path fill="#3f8fd6" d="M8 32.500v7c0 5 10.700 9 24 9s24-4 24-9v-7c-4 4.500-13.500 7-24 7s-20-2.500-24-7z"/>
+  <path fill="#56a6ea" d="M8 18v7c0 5 10.700 9 24 9s24-4 24-9v-7c-4 4.500-13.500 7-24 7S12 22.500 8 18z"/>
+  <ellipse cx="32" cy="12" rx="24" ry="9" fill="#7cc0f7"/>
+</svg>
